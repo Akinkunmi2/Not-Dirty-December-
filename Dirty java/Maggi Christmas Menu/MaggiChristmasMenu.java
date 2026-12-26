@@ -14,19 +14,29 @@ public class MaggiChristmasMenu{
     
     for(int index = userChoice ; index > 0; index--){
        if(index == 1){
+          System.out.println();
           System.out.println("On the "  + userNumber[0] + " of Christmas my maggi gave me: ");
           System.out.println("  " + "Fufu with egusi");
+
+          break;
+          
       }
 else{
 
         System.out.println();
 
-        System.out.println("'On the " + userNumber[index - 1 ] + " of Christmas  my maggi gave me: ");
-      for(int counter = userChoice - 1; counter  >= 0; counter--){
+        
+
+        System.out.println(" On the " + userNumber[index - 1 ] + " of Christmas  my maggi gave me: ");
+
+      
+      for(int counter = index ; counter  > 0;  counter-- ){
         
           
 
-          System.out.println("    "  + maggiMenu[counter] );
+          System.out.println("    "  + maggiMenu[counter - 1 ] );
+         
+          
         
         }
 }
